@@ -1,0 +1,115 @@
+{
+  "project_info": {
+    "project_number": "851743474169",
+    "firebase_url": "https://composed-future-810.firebaseio.com",
+    "project_id": "composed-future-810",
+    "storage_bucket": "composed-future-810.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:851743474169:android:90281f40c87129d652fd28",
+        "android_client_info": {
+          "package_name": "com.emudhra.emSigner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "851743474169-06g6c6ljo9njnkv751qs3q0jq0rei7cm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emudhra.emSigner",
+            "certificate_hash": "2384c66d5c7671fb0478a5c72c7a08b0f14a8829"
+          }
+        },
+        {
+          "client_id": "851743474169-135ek7f3uvg7e4631th5esh5ma61984g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emudhra.emSigner",
+            "certificate_hash": "2b98c1b7d140eac3f5476080536623cdbe0206dd"
+          }
+        },
+        {
+          "client_id": "851743474169-fj3o94tcpuui29lt2vsramnhmf31fqds.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emudhra.emSigner",
+            "certificate_hash": "bce648c3ce2baa89e8823def3367f695ac029d10"
+          }
+        },
+        {
+          "client_id": "851743474169-o5og006cau77meaid81btdmgh6b21vvj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emudhra.emSigner",
+            "certificate_hash": "72c488e2dbb7fa2c69f75c0068e01e370ca765d9"
+          }
+        },
+        {
+          "client_id": "851743474169-n6g2hrntudmpjsief8ose3ugns2sdhoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrhHIDoupJcXK_5wSq8zdHiWEpOR70PZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "851743474169-4hffqg5398h76d1t7ad6ttpdornb1pi6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "851743474169-9fl1h86722dgohmkufbilv5huuln3bsf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.emudhracompany.emsigner"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:851743474169:android:b576383f9d9f7ae452fd28",
+        "android_client_info": {
+          "package_name": "com.emudhracompany.emsigner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "851743474169-n6g2hrntudmpjsief8ose3ugns2sdhoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrhHIDoupJcXK_5wSq8zdHiWEpOR70PZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "851743474169-4hffqg5398h76d1t7ad6ttpdornb1pi6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "851743474169-9fl1h86722dgohmkufbilv5huuln3bsf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.emudhracompany.emsigner"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

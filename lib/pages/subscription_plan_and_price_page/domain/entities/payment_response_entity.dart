@@ -1,0 +1,4 @@
+class PaymentResponseEntity {
+  bool? isSuccess;
+  
+}

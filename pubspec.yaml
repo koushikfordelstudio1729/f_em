@@ -1,0 +1,425 @@
+name: em_signer_flutter
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 3.2.3+1
+# version: 1.0.0+
+
+environment:
+  sdk: ">=3.4.4 <4.0.0"
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  youtube_player_flutter: ^9.1.1
+
+  flutter_svg: ^2.0.10+1
+  flutter_riverpod: ^2.5.1
+  connectivity_plus: ^6.0.5
+  dio: ^5.6.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  logger: ^2.4.0
+  go_router: ^14.2.7
+  flutter_dotenv: ^5.1.0
+  intl: ^0.19.0
+  build_runner: ^2.4.12
+  intl_translation: ^0.20.0
+  provider: ^6.1.2
+  tutorial_coach_mark: ^1.2.11
+  carousel_slider: ^5.0.0
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  cupertino_icons: ^1.0.6
+  path_provider: ^2.1.4
+  camera: ^0.10.0
+  file_picker: ^5.2.2
+  image_picker: ^1.1.2
+  dotted_border: ^2.1.0
+  google_fonts: ^6.1.0
+  google_sign_in: 6.1.4
+  flutter_appauth: ^8.0.0+1
+  firebase_core: ^2.24.2
+  image: ^4.3.0
+  background_remover: ^0.0.3
+  firebase_auth: ^4.15.3
+  geocoding: ^3.0.0
+  webview_flutter: ^4.2.0
+  webview_flutter_android: ^4.3.2
+  webview_flutter_wkwebview: ^3.16.2
+
+  flutter_inappwebview: ^6.1.5
+
+  open_file: ^3.5.10
+  permission_handler: ^11.3.1
+  video_player: ^2.5.0
+  device_info_plus: ^10.1.2
+  flutter_pdfview: ^1.2.5
+  table_calendar: ^3.0.8
+  local_auth: ^2.3.0
+  xml: ^6.5.0
+  country_code_picker: ^3.1.0
+  aad_oauth: ^1.0.1
+  firebase_messaging: ^14.7.9
+  flutter_local_notifications: ^18.0.1
+  payu_checkoutpro_flutter: ^1.0.0
+  firebase_crashlytics: ^3.5.7
+  firebase_analytics: ^10.10.7
+  read_pdf_text: ^0.2.3
+  pdf_render: ^1.2.4
+  screenshot: ^3.0.0
+  flutter_image_compress: ^2.4.0
+  flutter_web_auth: ^0.6.0
+  app_settings: ^4.2.0
+  collection: ^1.18.0
+  baseflow_plugin_template: ^2.2.0
+  geolocator: ^13.0.2
+  package_info_plus: ^8.3.0
+  path: ^1.8.3
+  edge_detection: ^1.1.2
+  flutter_doc_scanner: ^0.0.16
+  flutter_secure_storage: ^9.0.0
+  encrypt: ^5.0.0
+  youtube_player_iframe: ^5.2.1
+  flutter_stripe: ^9.0.0
+  url_launcher: ^6.3.1
+  sms_autofill: ^2.4.1
+  video_thumbnail: ^0.5.0
+  # ffmpeg_kit_flutter: ^6.0.3
+  # ffmpeg_kit_flutter_min_gpl: 6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.4
+
+dependency_overrides:
+  webview_flutter_wkwebview: ^3.17.0
+  flutter_plugin_android_lifecycle: 2.0.15
+  geolocator_android:
+    path: ./local_plugins/geolocator_android
+  google_sign_in_ios: 5.6.2
+  firebase_core_platform_interface: 4.8.0
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^3.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+flutter_launcher_icons:
+  image_path_android: "assets/emSIgner_app_icon.png"
+  image_path_ios: "assets/emSIgner_app_icon.png"
+  android: true # can specify file name here e.g. "ic_launcher"
+  ios: true # can specify file name here e.g. "My-Launcher-Icon"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  remove_alpha_ios: true
+  background_color_ios: "#ffffff"
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/emsigner_logo.png
+  branding: assets/copyright_logo.png
+
+  # Platform specific
+  android: false # Disable for Android since you only want iOS
+  ios: true
+  web: false
+
+  # iOS specific content mode
+  ios_content_mode: scaleAspectFit # This will maintain aspect ratio without stretching
+
+  # Branding configuration
+  image_ios: assets/emSigner_logo_ios.png
+  branding_mode: bottom
+  branding_ios: assets/branding_logo_ios.png
+  branding_bottom_padding_ios: 50 # Adjust this value based on your needs
+
+  # Control fullscreen mode
+  fullscreen: true # This will hide the status bar during splash
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+    - assets/
+    - assets/msal_config.json
+    - assets/copyright_logo.png
+    - assets/emsigner_logo.png
+    - .env
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts/DMSans-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/DMSans-ThinItalic.ttf
+          weight: 100
+          style: italic
+        - asset: assets/fonts/DMSans-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/DMSans-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: assets/fonts/DMSans-Light.ttf
+          weight: 300
+        - asset: assets/fonts/DMSans-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/DMSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/DMSans-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/DMSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/DMSans-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/DMSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/DMSans-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/DMSans-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/DMSans-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/DMSans-Black.ttf
+          weight: 900
+        - asset: assets/fonts/DMSans-BlackItalic.ttf
+          weight: 900
+          style: italic
+    - family: Arial
+      fonts:
+        - asset: assets/fonts/Arial.ttf
+          weight: 100
+          style: normal
+        - asset: assets/fonts/Arial_Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/Arial_Bold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/Arial_Bold_Italic.ttf
+          weight: 700
+          style: italic
+    - family: Amble
+      fonts:
+        - asset: assets/fonts/Amble-Regular.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/Amble-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/Amble-Bold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/Amble-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Amble Light
+      fonts:
+        - asset: assets/fonts/Amble-Light.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/Amble-LightItalic.ttf
+          weight: 400
+          style: italic
+    - family: Amble Light Condensed
+      fonts:
+        - asset: assets/fonts/Amble-LightCondensed.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/Amble-LightCondensedItalic.ttf
+          weight: 700
+          style: italic
+    - family: Bodoni MT
+      fonts:
+        - asset: assets/fonts/BOD_R.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/BOD_I.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/BOD_B.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/BOD_BI.ttf
+          weight: 700
+          style: italic
+    - family: Bodoni Book
+      fonts:
+        - asset: assets/fonts/BodoniBT-Book.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/BodoniBT-BookItalic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/BodoniBT-Bold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/BodoniBT-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Bodoni SSK Regular
+      fonts:
+        - asset: assets/fonts/BodoniSSk_Regular.ttf
+          weight: 400
+          style: normal
+    - family: Calibri
+      fonts:
+        - asset: assets/fonts/calibri.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/Calibrii.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/calibri_bold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/calibribi.ttf
+          weight: 700
+          style: italic
+    - family: Candida BT
+      fonts:
+        - asset: assets/fonts/Candida_BT_Bold.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/CandidaBTItalic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/CandidaBTRoman.ttf
+          weight: 700
+          style: normal
+    - family: Chaucer
+      fonts:
+        - asset: assets/fonts/Chaucer.ttf
+          weight: 400
+          style: normal
+    - family: Courier New
+      fonts:
+        - asset: assets/fonts/CourierPrime-Regular.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/CourierPrime-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/CourierPrime-Bold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/CourierPrime-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Edwardian
+      fonts:
+        - asset: assets/fonts/edwardianscriptitc.ttf
+          weight: 400
+          style: normal
+    - family: Mariage
+      fonts:
+        - asset: assets/fonts/Mariage_Normal.ttf
+          weight: 400
+          style: normal
+    - family: Tahoma
+      fonts:
+        - asset: assets/fonts/Tahoma.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/TahomaBd.ttf
+          weight: 700
+          style: normal
+    - family: Tampus Sans itc
+      fonts:
+        - asset: assets/fonts/TEMPSITC.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/TempusSansItc-italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/TempusSansITC_Bold.ttf
+          weight: 700
+          style: normal
+    - family: Trajan Pro
+      fonts:
+        - asset: assets/fonts/trajanpro_regular.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/trajanpro_italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/trajanpro_bold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/trajanpro_bolditalic.ttf
+          weight: 700
+          style: italic
+    - family: Times New Roman
+      fonts:
+        - asset: assets/fonts/TimesNewRoman.ttf
+          weight: 400
+          style: normal
+        - asset: assets/fonts/TimesNewRomanIt.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/TimesNewRomanBd.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/TimesNewRomanBdIt.ttf
+          weight: 700
+          style: italic
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages

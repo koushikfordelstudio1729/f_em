@@ -1,0 +1,114 @@
+{
+  "originHash" : "8cd219da78bc1cd6c5e436515be3377df087ca2532f9f5f71424ffb11989bea5",
+  "pins" : [
+    {
+      "identity" : "ios-custom-browser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/iOS-Custom-Browser.git",
+      "state" : {
+        "revision" : "ac69973d8d7f49d969ecc881b454ab7ddaacd3d6",
+        "version" : "11.1.0"
+      }
+    },
+    {
+      "identity" : "ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/iOS-SDK.git",
+      "state" : {
+        "revision" : "88fdaba0f85ef6ae3897a5e2f9abcb14002bbf43",
+        "version" : "11.3.0"
+      }
+    },
+    {
+      "identity" : "payu-params-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/payu-params-iOS.git",
+      "state" : {
+        "revision" : "2a39c0543886a231afa96dbdc02f6805aecc6270",
+        "version" : "6.3.0"
+      }
+    },
+    {
+      "identity" : "payu-upi-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/payu-upi-ios-sdk.git",
+      "state" : {
+        "revision" : "d0fed3e27c422a7aec21586cfdbdc07fc625c2d0",
+        "version" : "10.3.0"
+      }
+    },
+    {
+      "identity" : "payuanalytics-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUAnalytics-iOS.git",
+      "state" : {
+        "revision" : "5531c51a199d25780459f3285b198dfc13f3f990",
+        "version" : "4.0.2"
+      }
+    },
+    {
+      "identity" : "payuassetlibrary-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUAssetLibrary-iOS.git",
+      "state" : {
+        "revision" : "1d08333eac46436555731ecf2efe6f453218e532",
+        "version" : "4.0.1"
+      }
+    },
+    {
+      "identity" : "payucheckoutpro-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUCheckoutPro-iOS.git",
+      "state" : {
+        "revision" : "2c8d2bb913b78fc029c2bb502fec1aca7cfc1272",
+        "version" : "8.4.0"
+      }
+    },
+    {
+      "identity" : "payucommonui-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUCommonUI-iOS",
+      "state" : {
+        "revision" : "62e969df81ce941e7f516ef06204e930f365a553",
+        "version" : "2.1.0"
+      }
+    },
+    {
+      "identity" : "payucrashreporter-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUCrashReporter-iOS.git",
+      "state" : {
+        "revision" : "454760775aaa4a9cf9d9a3ec8aec2fdf276ad664",
+        "version" : "4.0.1"
+      }
+    },
+    {
+      "identity" : "payuindia-cardscanner-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUIndia-CardScanner-iOS.git",
+      "state" : {
+        "revision" : "847841904e508f48e03a491ee7a0b2f716fc8c47",
+        "version" : "2.0.1"
+      }
+    },
+    {
+      "identity" : "payunativeotpassist-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUNativeOtpAssist-iOS.git",
+      "state" : {
+        "revision" : "8efc1e89725b941bb4d3606374736d6375a450e8",
+        "version" : "4.1.0"
+      }
+    },
+    {
+      "identity" : "payunetworkreachability-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/payu-intrepos/PayUNetworkReachability-iOS.git",
+      "state" : {
+        "revision" : "2c4e108fa7654cfca2dbb4f96f176a5788470d18",
+        "version" : "2.1.1"
+      }
+    }
+  ],
+  "version" : 3
+}

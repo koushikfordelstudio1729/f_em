@@ -1,0 +1,9 @@
+import 'package:em_signer_flutter/pages/authorized_signatory_enrolment/app/views/authorized_signatory_enrolment_upload_file_step4/authorized_signatory_enrolment_upload_file_step4_state.dart';
+import 'package:em_signer_flutter/pages/authorized_signatory_enrolment/app/views/authorized_signatory_enrolment_upload_file_step4/authorized_signatory_enrolment_upload_file_step4_viewmodel.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+final authorizedSignatoryEnrolmentUploadFileStep4Provider =
+    StateNotifierProvider<AuthorizedSignatoryEnrolmentUploadFileStep4Viewmodel,
+        AuthorizedSignatoryEnrolmentUploadFileStep4State>((ref) {
+  return AuthorizedSignatoryEnrolmentUploadFileStep4Viewmodel();
+});

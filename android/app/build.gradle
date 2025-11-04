@@ -1,0 +1,148 @@
+plugins {
+    id "com.android.application"
+    id 'com.google.gms.google-services'
+    id 'com.google.firebase.crashlytics' // FlutterFire Configuration
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader("UTF-8") { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty("flutter.versionCode")
+if (flutterVersionCode == null) {
+    flutterVersionCode = "74"
+}
+
+def flutterVersionName = localProperties.getProperty("flutter.versionName")
+if (flutterVersionName == null) {
+    flutterVersionName = "3.2.0"
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('key.properties')
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+android {
+    namespace = "com.emudhra.emSigner"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+
+    dexOptions {
+        javaMaxHeapSize "4g"
+    }
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    
+    packagingOptions {
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/LICENSE.txt'
+        exclude 'META-INF/license.txt'
+        exclude 'META-INF/NOTICE'
+        exclude 'META-INF/NOTICE.txt'
+        exclude 'META-INF/notice.txt'
+        exclude 'META-INF/ASL2.0'
+        
+        // Add these to avoid duplicate class conflicts
+        pickFirst 'lib/armeabi-v7a/libc++_shared.so'
+        pickFirst 'lib/arm64-v8a/libc++_shared.so'
+        pickFirst 'lib/x86/libc++_shared.so'
+        pickFirst 'lib/x86_64/libc++_shared.so'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "com.emudhra.emSigner"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutterVersionCode.toInteger()
+        versionName = flutterVersionName
+        minSdkVersion = 23
+        targetSdkVersion = 34
+        multiDexEnabled true
+        manifestPlaceholders = [
+            appAuthRedirectScheme: "com.emudhra.emSigner",
+            'microsoftRedirectScheme': 'msauth://com.emudhra.emSigner/oauth2redirect'
+        ]
+    }
+
+    signingConfigs {
+        release {
+            keyAlias = keystoreProperties['keyAlias']
+            keyPassword = keystoreProperties['keyPassword']
+            storeFile = keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
+            storePassword = keystoreProperties['storePassword']
+        }
+    }
+
+    buildTypes {
+        debug {
+            manifestPlaceholders += [
+                // 'GOOGLE_SIGN_IN_CLIENT_ID': '1020585170794-16q4ujltq5hghdeqavlb8167qcuj1qpg.apps.googleusercontent.com'
+                'GOOGLE_SIGN_IN_CLIENT_ID': '851743474169-06g6c6ljo9njnkv751qs3q0jq0rei7cm.apps.googleusercontent.com'
+            ]
+        }
+
+        release { 
+            signingConfig = signingConfigs.release
+            minifyEnabled false
+            shrinkResources false
+            manifestPlaceholders += [
+                // 'GOOGLE_SIGN_IN_CLIENT_ID': '1020585170794-p8vi2j7em5bo08l0jevlmu94jt1ujuea.apps.googleusercontent.com'
+                'GOOGLE_SIGN_IN_CLIENT_ID': '851743474169-06g6c6ljo9njnkv751qs3q0jq0rei7cm.apps.googleusercontent.com'
+            ]
+        }
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all {
+            def date = new Date().format("yyyyMMdd")
+            outputFileName = "app-${variant.buildType.name}-${date}.apk"
+        }
+    }
+
+    lintOptions {
+        disable 'InvalidPackage'
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+configurations {
+    // This configuration will help us handle the duplicate PDFium libraries
+    all*.exclude group: 'com.github.mhiew', module: 'pdfium-android'
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-auth:20.7.0' // Google Play Services for Google Sign-In
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'com.microsoft.identity.client:msal:4.+'
+    implementation platform('com.google.firebase:firebase-bom:32.7.0')  // Use latest version
+    implementation 'com.google.firebase:firebase-messaging'
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation("com.google.firebase:firebase-crashlytics")
+    
+    // Keep only one version of the PDF library
+    implementation 'com.github.barteksc:pdfium-android:1.9.0' // Pdfium (For PDF rendering)
+    
+    implementation 'androidx.appcompat:appcompat:1.6.1' // Required dependency for Pdfium
+    implementation 'androidx.core:core-ktx:1.10.1' // Ensure compatibility
+}
